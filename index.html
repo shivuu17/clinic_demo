@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Clinic | Advanced Care</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Preloader -->
+    <div id="premium-preloader">
+        <div class="preloader-particles"></div>
+        <div class="preloader-content">
+            <div class="preloader-logo">Health<span class="text-primary">Care+</span></div>
+            
+            <div class="medical-cross-container">
+                <div class="medical-cross">
+                    <span></span><span></span>
+                </div>
+                <div class="progress-ring-container">
+                    <svg class="progress-ring" width="120" height="120">
+                        <circle class="progress-ring__circle" stroke="var(--primary)" stroke-width="4" fill="transparent" r="54" cx="60" cy="60"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <div class="preloader-text-container">
+                <div class="preloader-text">Preparing Your Care Experience<span class="dots"></span></div>
+                <div class="preloader-percentage" id="loader-percentage">0%</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Health<span class="text-primary">Care+</span></a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#doctors" class="nav-link">Doctors</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#appointment" class="btn btn-primary nav-btn">Book Appointment</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero section">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <h1>Advanced Care for a <span class="text-primary">Healthier Tomorrow</span></h1>
+                <p class="subheading">Experience world-class healthcare with our team of certified specialists dedicated to your well-being.</p>
+                <div class="hero-buttons">
+                    <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+                    <a href="#services" class="btn btn-secondary">View Services</a>
+                </div>
+            </div>
+            <div class="hero-image reveal delay-1">
+                <img src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Doctor smiling">
+                <div class="floating-badge">
+                    <div class="icon"><i class="fas fa-heartbeat"></i></div>
+                    <div class="text">
+                        <strong>24/7 Care</strong>
+                        <span>Always available</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Clinic -->
+    <section id="about" class="about section bg-light">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern Clinic">
+                </div>
+                <div class="about-content reveal delay-1">
+                    <div class="section-header">
+                        <span class="subtitle">About Our Clinic</span>
+                        <h2>Committed to Your Health and Happiness</h2>
+                    </div>
+                    <p>Since our founding, we've remained at the forefront of medical excellence, combining state-of-the-art technology with compassionate, patient-centered care. Your health is our highest priority.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-user-md text-primary"></i>
+                            <h4>Certified Doctors</h4>
+                            <p>Top medical professionals</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-microscope text-secondary"></i>
+                            <h4>Modern Equipment</h4>
+                            <p>Advanced medical tech</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-award text-primary"></i>
+                            <h4>15+ Years</h4>
+                            <p>Trusted experience</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-ambulance text-secondary"></i>
+                            <h4>Emergency</h4>
+                            <p>Immediate response</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Our Services -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="subtitle">Our Services</span>
+                <h2>Comprehensive Healthcare Solutions</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="icon-wrapper"><i class="fas fa-stethoscope"></i></div>
+                    <h3>General Checkup</h3>
+                    <p>Routine examinations to ensure your overall health and prevent future illnesses.</p>
+                </div>
+                <div class="service-card reveal delay-1">
+                    <div class="icon-wrapper"><i class="fas fa-tooth"></i></div>
+                    <h3>Dental Care</h3>
+                    <p>Advanced dentistry services for a healthy and beautiful smile.</p>
+                </div>
+                <div class="service-card reveal delay-2">
+                    <div class="icon-wrapper"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Cardiology</h3>
+                    <p>Expert heart care with state-of-the-art diagnostic technology.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="icon-wrapper"><i class="fas fa-bone"></i></div>
+                    <h3>Physiotherapy</h3>
+                    <p>Rehabilitation and physical therapy to restore movement and function.</p>
+                </div>
+                <div class="service-card reveal delay-1">
+                    <div class="icon-wrapper"><i class="fas fa-eye"></i></div>
+                    <h3>Eye Care</h3>
+                    <p>Comprehensive vision correction and eye disease treatments.</p>
+                </div>
+                <div class="service-card reveal delay-2">
+                    <div class="icon-wrapper"><i class="fas fa-vial"></i></div>
+                    <h3>Laboratory Tests</h3>
+                    <p>Accurate and fast diagnostics with our modern in-house laboratory.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Stats Section -->
+    <section class="stats section bg-primary text-white">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="counter" data-target="15000">0</h3>
+                    <p>Patients Served</p>
+                </div>
+                <div class="stat-item reveal delay-1">
+                    <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item reveal delay-2">
+                    <div class="stat-icon"><i class="fas fa-user-md"></i></div>
+                    <h3 class="counter" data-target="45">0</h3>
+                    <p>Expert Doctors</p>
+                </div>
+                <div class="stat-item reveal delay-3">
+                    <div class="stat-icon"><i class="fas fa-hospital"></i></div>
+                    <h3 class="counter" data-target="12">0</h3>
+                    <p>Clinic Branches</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Doctors Section -->
+    <section id="doctors" class="doctors section bg-light">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="subtitle">Meet Our Team</span>
+                <h2>Our Dedicated Specialists</h2>
+            </div>
+            
+            <div class="doctors-grid">
+                <div class="doctor-card reveal">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Sarah Johnson">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="specialty">Cardiologist</p>
+                    </div>
+                </div>
+                <div class="doctor-card reveal delay-1">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Michael Lee">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Michael Lee</h3>
+                        <p class="specialty">Neurologist</p>
+                    </div>
+                </div>
+                <div class="doctor-card reveal delay-2">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1614608682850-e0d6ed316d47?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Emily Chen">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Emily Chen</h3>
+                        <p class="specialty">Pediatrician</p>
+                    </div>
+                </div>
+                <div class="doctor-card reveal delay-3">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. James Wilson">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. James Wilson</h3>
+                        <p class="specialty">Orthopedic Surgeon</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Testimonials -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="subtitle">Patient Reviews</span>
+                <h2>What Our Patients Say</h2>
+            </div>
+            
+            <div class="testimonial-container reveal">
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <div class="slide">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review">"The level of care I received was outstanding. The facilities are modern and spotless, and the staff made me feel comfortable throughout my entire visit. Highly recommended!"</p>
+                        <div class="client-info">
+                            <h4>David Anderson</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review">"Booking an appointment was seamless, and the doctor was extremely knowledgeable and attentive. It's refreshing to find a clinic that truly prioritizes patient health."</p>
+                        <div class="client-info">
+                            <h4>Jessica Smith</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review">"From the friendly receptionists to the highly skilled surgeons, my experience was top-notch. I felt informed and cared for every step of the way."</p>
+                        <div class="client-info">
+                            <h4>Robert Williams</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-dots">
+                    <button class="dot active" data-slide="0"></button>
+                    <button class="dot" data-slide="1"></button>
+                    <button class="dot" data-slide="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Appointment Form -->
+    <section id="appointment" class="appointment section bg-light">
+        <div class="container">
+            <div class="appointment-wrapper glass-panel reveal">
+                <div class="appointment-text">
+                    <h2>Book Your Appointment</h2>
+                    <p>Skip the line. Schedule your visit today and get priority access to our medical specialists.</p>
+                    <div class="contact-info-small">
+                        <div class="item">
+                            <i class="fas fa-phone text-primary"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="item">
+                            <i class="fas fa-clock text-secondary"></i>
+                            <span>Mon - Fri, 8:00 AM - 8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="appointment-form-container">
+                    <form id="bookingForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe">
+                            <span class="error-message" id="nameError">Name is required</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000">
+                            <span class="error-message" id="phoneError">Valid phone number required</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Appointment Date</label>
+                            <input type="date" id="date" name="date">
+                            <span class="error-message" id="dateError">Please select a date</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Department / Service</label>
+                            <select id="service" name="service">
+                                <option value="" disabled selected>Select a service...</option>
+                                <option value="general">General Checkup</option>
+                                <option value="dental">Dental Care</option>
+                                <option value="cardio">Cardiology</option>
+                                <option value="physio">Physiotherapy</option>
+                            </select>
+                            <span class="error-message" id="serviceError">Please select a service</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Appointment</button>
+                        
+                        <div class="success-message" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Appointment Request Sent Successfully! We will call you to confirm.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="subtitle">Get in Touch</span>
+                <h2>Contact & Location</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-details reveal">
+                    <div class="contact-card">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info">
+                            <h4>Our Address</h4>
+                            <p>123 Medical Boulevard, Health District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="info">
+                            <h4>Phone Number</h4>
+                            <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div class="info">
+                            <h4>Email Address</h4>
+                            <p>info@healthcareplus.com<br>support@healthcareplus.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map reveal delay-1">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2527998699!2d-74.11976297312953!3d40.69766374878586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1689721345678!5m2!1sen!2sus" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo text-white">Health<span class="text-primary">Care+</span></a>
+                    <p>Providing premium, accessible, and compassionate healthcare services using the latest medical technologies.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">General Checkup</a></li>
+                        <li><a href="#">Dental Care</a></li>
+                        <li><a href="#">Cardiology</a></li>
+                        <li><a href="#">Physiotherapy</a></li>
+                        <li><a href="#">Laboratory Tests</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for health tips and updates.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" id="newsletterEmail" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div id="newsletterSuccess" style="display:none; color: var(--secondary); margin-top: 10px; font-size: 0.9rem;">
+                        <i class="fas fa-check-circle"></i> Subscribed successfully!
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HealthCare+ Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <a href="#appointment" class="floating-btn book-btn" title="Book Appointment">
+        <i class="fas fa-calendar-plus"></i>
+    </a>
+    
+    <a href="#hero" class="floating-btn top-btn" id="scrollTopBtn" title="Scroll to Top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
